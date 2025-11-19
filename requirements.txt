@@ -1,0 +1,9 @@
+gradio
+langchain
+langchain-core
+langchain-community
+pymupdf
+tqdm
+sentence-transformers
+chromadb
+langchain_groq
